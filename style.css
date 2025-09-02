@@ -1,0 +1,11 @@
+.image {
+    display: flex;
+    width: 800px;
+    justify-content: space-evenly;
+}
+.heading {
+    margin-top: 10px;
+    display: flex;
+    width: 60px;
+    height: 20px;
+}
